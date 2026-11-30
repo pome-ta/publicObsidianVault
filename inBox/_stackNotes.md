@@ -1,6 +1,8 @@
 もう面倒だから、全部書き落としていくか
 
 
+
+
 # 📝 2026/11/24
 
 ## rubicon-objc のa-shell / Pythonista3 実行整理
