@@ -1,5 +1,20 @@
 もう面倒だから、全部書き落としていくか
 
+# 📝 2026/11/29
+
+## pystaRubiconModules について考える
+
+[GitHub - pome-ta/pystaRubiconModules · GitHub](https://github.com/pome-ta/pystaRubiconModules/tree/main)
+
+
+Pythonista3 であれば、無限に遡るから、モノmodule としてローカルから取って来れるけど、
+a-Shell だと、参照top を固定してしまうから、そもそもの呼び方としても面倒か。。。
+
+
+とはいえ、モノmodule としたい場合は、実験的な意味合いが強いから、あまり気にしなくてもいいか。。。？
+エイリアスとして貼れたりするのかしら？
+
+
 
 
 
