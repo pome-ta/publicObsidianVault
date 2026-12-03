@@ -51,7 +51,7 @@
         "state": {
           "type": "search",
           "state": {
-            "query": "",
+            "query": "performSelector",
             "matchingCase": true,
             "explainSearch": false,
             "collapseAll": false,
@@ -82,7 +82,10 @@
         "type": "leaf",
         "state": {
           "type": "bookmarks",
-          "state": {},
+          "state": {
+            "showSearch": false,
+            "searchQuery": ""
+          },
           "icon": "lucide-bookmark",
           "title": "ブックマーク"
         }
@@ -159,11 +162,12 @@
   },
   "active": "f4317cdf2cbfbcf7",
   "lastOpenFiles": [
-    "agentPrompts/scratchpad.md",
+    "README.md",
     "inBox/_stackNotes.md",
+    "inBox/01_stackNotes.md",
+    "agentPrompts/scratchpad.md",
     "agentPrompts/note2611012217.md",
     "agentPrompts/note2610291747.md",
-    "inBox/01_stackNotes.md",
     "inBox/note2609080258.md",
     "inBox/note2608191355.md",
     "agentPrompts/note2607202118.md",
@@ -184,7 +188,6 @@
     "agentPrompts/note2607011123.md",
     "inBox/note2507141430.md",
     "inBox/note2505131200.md",
-    "inBox/note2505130119.md",
     "agentPrompts",
     "inBox"
   ]
