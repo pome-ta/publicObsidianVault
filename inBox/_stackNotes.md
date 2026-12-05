@@ -16,8 +16,6 @@ a-Shell だと、参照top を固定してしまうから、そもそもの呼�
 
 
 
-
-
 # 📝 2026/11/24
 
 ## rubicon-objc のa-shell / Pythonista3 実行整理
