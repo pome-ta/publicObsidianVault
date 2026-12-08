@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "inBox/_stackNotes.md",
+                "file": "agentPrompts/note2612081324.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "_stackNotes"
+              "title": "note2612081324"
             }
           }
         ]
@@ -160,12 +160,15 @@
       "zk-prefixer:新規ユニークノートの作成": false
     }
   },
-  "active": "f4317cdf2cbfbcf7",
+  "active": "2c4a236a0aa458cd",
   "lastOpenFiles": [
-    "README.md",
-    "inBox/_stackNotes.md",
-    "inBox/01_stackNotes.md",
+    "agentPrompts/note2612081322.md",
+    "agentPrompts/note2612081324.md",
+    "agentPrompts/note2612081321.md",
     "agentPrompts/scratchpad.md",
+    "inBox/_stackNotes.md",
+    "README.md",
+    "inBox/01_stackNotes.md",
     "agentPrompts/note2611012217.md",
     "agentPrompts/note2610291747.md",
     "inBox/note2609080258.md",
@@ -185,9 +188,6 @@
     "agentPrompts/note2607132239.md",
     "agentPrompts/note2512221514.md",
     "agentPrompts/note2607022237.md",
-    "agentPrompts/note2607011123.md",
-    "inBox/note2507141430.md",
-    "inBox/note2505131200.md",
     "agentPrompts",
     "inBox"
   ]
