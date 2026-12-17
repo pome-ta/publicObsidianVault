@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "5ca45280e5534f91",
+        "id": "ab12a342bda011b6",
         "type": "tabs",
         "children": [
           {
-            "id": "f4317cdf2cbfbcf7",
+            "id": "3a46c572b24e24cd",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "agentPrompts/note2612081324.md",
+                "file": "agentPrompts/scratchpad.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "note2612081324"
+              "title": "scratchpad"
             }
           }
         ]
@@ -136,7 +136,7 @@
         "state": {
           "type": "outline",
           "state": {
-            "file": "inBox/_stackNotes.md",
+            "file": "agentPrompts/note2612081321.md",
             "followCursor": false,
             "showSearch": false,
             "searchQuery": ""
@@ -160,11 +160,11 @@
       "zk-prefixer:新規ユニークノートの作成": false
     }
   },
-  "active": "2c4a236a0aa458cd",
+  "active": "3a46c572b24e24cd",
   "lastOpenFiles": [
-    "agentPrompts/note2612081322.md",
-    "agentPrompts/note2612081324.md",
     "agentPrompts/note2612081321.md",
+    "agentPrompts/note2612081324.md",
+    "agentPrompts/note2612081322.md",
     "agentPrompts/scratchpad.md",
     "inBox/_stackNotes.md",
     "README.md",
